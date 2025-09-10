@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #1a001f;
+  color: #fff;
+  text-align: center;
+}
+
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+.slides {
+  display: none;
+}
+
+.slides img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+.text {
+  color: #fff;
+  font-size: 1.4rem;
+  padding: 12px;
+  position: absolute;
+  bottom: 24px;
+  width: 100%;
+  text-align: center;
+  background: rgba(0,0,0,0.4);
+  border-radius: 0 0 16px 16px;
+}
+
+.spotify-player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+}
